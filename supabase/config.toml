@@ -1,0 +1,10 @@
+project_id = "lsedqamayfidyqjcwfyd"
+
+[functions.create-checkout]
+verify_jwt = false
+
+[functions.paystack-webhook]
+verify_jwt = false
+
+[functions.smart-creatives-payments]
+verify_jwt = false
