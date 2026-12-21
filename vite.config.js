@@ -1,2 +1,16 @@
+import { resolve } from 'node:path';
 import { defineConfig } from 'vite';
-export default defineConfig({ build: { outDir: 'dist' } });
+
+export default defineConfig({
+  build: {
+    outDir: 'dist',
+    rollupOptions: {
+      input: {
+        main: resolve(process.cwd(), 'index.html'),
+        admin: resolve(process.cwd(), 'admin/index.html'),
+        hub: resolve(process.cwd(), 'hub/index.html'),
+        learnerRegistration: resolve(process.cwd(), 'learner-registration/index.html')
+      }
+    }
+  }
+});
