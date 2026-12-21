@@ -10,7 +10,8 @@ export default defineConfig({
         main: resolve(process.cwd(), 'index.html'),
         admin: resolve(process.cwd(), 'admin/index.html'),
         hub: resolve(process.cwd(), 'hub/index.html'),
-        learnerRegistration: resolve(process.cwd(), 'learner-registration/index.html')
+        learnerRegistration: resolve(process.cwd(), 'learner-registration/index.html'),
+        websiteWorkshop: resolve(process.cwd(), 'website-workshop/index.html')
       }
     }
   }
